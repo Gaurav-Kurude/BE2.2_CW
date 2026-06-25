@@ -56,8 +56,8 @@ async function readAllMovies(){
 async function readMovieByDirector(directorName){
     try{
       const movieByDirector = await Movie.findOne({director: directorName});
-      console.log(movieByDirector)
-    } catch{
+      console.log(movieByDirector);
+    } catch(error){
         throw error
     }
 }
