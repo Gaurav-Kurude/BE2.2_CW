@@ -40,11 +40,9 @@ async function readMovieByTitle(movieTitle){
     throw error
   }
 }
-
 // readMovieByTitle("3 Idiots");
 
 // to get all the movies in database
-
 async function readAllMovies(){
     try{
       const allMovies = await Movie.find()
@@ -63,5 +61,4 @@ async function readMovieByDirector(directorName){
         throw error
     }
 }
-
 readMovieByDirector("Kabir Khan");
